@@ -1,0 +1,6 @@
+customer_id,name,city,email,updated_at
+C001,Aarav Sharma,Jaipur,aarav@example.com,2026-01-01 09:00:00
+C002,Meera Singh,Delhi,meera@example.com,2026-01-02 10:00:00
+C003,Kabir Verma,Mumbai,kabir@example.com,2026-01-03 11:00:00
+C004,Anaya Gupta,Pune,anaya@example.com,2026-01-04 12:00:00
+C005,Ishaan Jain,Jaipur,ishaan@example.com,2026-01-05 13:00:00
