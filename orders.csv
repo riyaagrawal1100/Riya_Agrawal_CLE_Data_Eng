@@ -1,0 +1,10 @@
+order_id,customer_id,order_date,quantity,amount,city
+1001,C01,2026-12-01,2,500.00,Jaipur
+1002,C02,2026-12-01,1,1200.00,Delhi
+1003,C01,2026-12-02,3,250.00,Jaipur
+1004,C03,2026-12-02,1,800.00,Mumbai
+1005,C04,2026-12-03,2,450.00,Pune
+1002,C02,2026-12-01,1,1200.00,Delhi
+1006,C05,2026-12-03,1,not_available,Jaipur
+1007,C06,not_a_date,1,300.00,Delhi
+1008,,2026-12-03,1,150.00,Pune

@@ -1,0 +1,6 @@
+{"event_id": "E01", "order_id": "1001", "event_type": "placed", "event_date": "2026-12-01"}
+{"event_id": "E02", "order_id": "1002", "event_type": "placed", "event_date": "2026-12-01"}
+{"event_id": "E03", "order_id": "1003", "event_type": "shipped", "event_date": "2026-12-02"}
+{"event_id": "E04", "order_id": "1004", "event_type": "placed", "event_date": "2026-12-02"}
+{"event_id": "E05", "order_id": "1005", "event_type": "delivered", "event_date": "2026-12-03"}
+{"event_id": "E06", "order_id": "9999", "event_type": "placed", "event_date": "2026-12-03"}
