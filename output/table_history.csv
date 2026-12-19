@@ -1,0 +1,3 @@
+run_time,batch_id,bronze_rows,silver_rows,rejected_rows,gold_rows
+2026-12-19 10:49:13,0f44f425,6,3,2,3
+2026-12-19 10:49:24,a05d13a2,6,3,2,3

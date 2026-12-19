@@ -1,0 +1,13 @@
+transaction_id,customer_id,amount,transaction_ts,location,ingestion_timestamp,source_file,batch_id
+T001,C001,2500.00,2026-12-01 10:15:00,Jaipur,2026-12-19 10:49:13,transactions.csv,0f44f425
+T002,C002,1200.00,2026-12-01 11:30:00,Delhi,2026-12-19 10:49:13,transactions.csv,0f44f425
+T003,C001,500.00,2026-12-02 09:10:00,Jaipur,2026-12-19 10:49:13,transactions.csv,0f44f425
+T004,C003,oops,2026-12-02 12:00:00,Mumbai,2026-12-19 10:49:13,transactions.csv,0f44f425
+T005,C004,900.00,not-a-date,Pune,2026-12-19 10:49:13,transactions.csv,0f44f425
+T002,C002,1200.00,2026-12-01 11:30:00,Delhi,2026-12-19 10:49:13,transactions.csv,0f44f425
+T001,C001,2500.00,2026-12-01 10:15:00,Jaipur,2026-12-19 10:49:24,transactions.csv,a05d13a2
+T002,C002,1200.00,2026-12-01 11:30:00,Delhi,2026-12-19 10:49:24,transactions.csv,a05d13a2
+T003,C001,500.00,2026-12-02 09:10:00,Jaipur,2026-12-19 10:49:24,transactions.csv,a05d13a2
+T004,C003,oops,2026-12-02 12:00:00,Mumbai,2026-12-19 10:49:24,transactions.csv,a05d13a2
+T005,C004,900.00,not-a-date,Pune,2026-12-19 10:49:24,transactions.csv,a05d13a2
+T002,C002,1200.00,2026-12-01 11:30:00,Delhi,2026-12-19 10:49:24,transactions.csv,a05d13a2

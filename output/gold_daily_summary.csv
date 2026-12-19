@@ -1,0 +1,4 @@
+transaction_date,customer_id,customer_name,city,transaction_count,total_amount,average_amount
+2026-12-01,C001,Asha,Jaipur,1,2500.00,2500.00
+2026-12-01,C002,Rahul,Delhi,1,1200.00,1200.00
+2026-12-02,C001,Asha,Jaipur,1,500.00,500.00

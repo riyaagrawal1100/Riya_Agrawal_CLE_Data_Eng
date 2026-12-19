@@ -1,0 +1,24 @@
+LAB 7 ARCHITECTURE (LOCAL PYTHON VERSION)
+
+ data/customers.csv -----------+
+                               |
+ data/transactions.csv --> BRONZE
+                    raw rows + ingestion time + source file + batch ID
+                               |
+                               v
+                         SILVER CLEANING
+                 type checks / duplicate removal
+                    customer join / reject bad rows
+                               |
+                     quality checks pass?
+                               |
+                               v
+                             GOLD
+              daily customer transaction summary
+
+Rejected records are saved separately. If Silver fails its quality checks, the
+pipeline stops and Gold is not processed. transaction_id is the upsert key.
+Each successful run is recorded in table_history.csv.
+
+Note: this local diagram represents the medallion workflow. It does not represent
+actual Spark or Delta Lake storage; CSV files are used for this beginner VS Code demo.

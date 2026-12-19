@@ -1,0 +1,5 @@
+transaction_id,customer_id,amount,transaction_ts,location,ingestion_timestamp,source_file,batch_id,reason
+T004,C003,oops,2026-12-02 12:00:00,Mumbai,2026-12-19 10:49:13,transactions.csv,0f44f425,could not convert string to float: 'oops'
+T005,C004,900.00,not-a-date,Pune,2026-12-19 10:49:13,transactions.csv,0f44f425,time data 'not-a-date' does not match format '%Y-%m-%d %H:%M:%S'
+T004,C003,oops,2026-12-02 12:00:00,Mumbai,2026-12-19 10:49:24,transactions.csv,a05d13a2,could not convert string to float: 'oops'
+T005,C004,900.00,not-a-date,Pune,2026-12-19 10:49:24,transactions.csv,a05d13a2,time data 'not-a-date' does not match format '%Y-%m-%d %H:%M:%S'

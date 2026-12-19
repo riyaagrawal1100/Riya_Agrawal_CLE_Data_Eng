@@ -1,0 +1,4 @@
+transaction_id,customer_id,customer_name,city,amount,transaction_timestamp,location
+T001,C001,Asha,Jaipur,2500.00,2026-12-01 10:15:00,Jaipur
+T002,C002,Rahul,Delhi,1200.00,2026-12-01 11:30:00,Delhi
+T003,C001,Asha,Jaipur,500.00,2026-12-02 09:10:00,Jaipur

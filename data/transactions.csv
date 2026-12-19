@@ -1,0 +1,7 @@
+transaction_id,customer_id,amount,transaction_ts,location
+T001,C001,2500.00,2026-12-01 10:15:00,Jaipur
+T002,C002,1200.00,2026-12-01 11:30:00,Delhi
+T003,C001,500.00,2026-12-02 09:10:00,Jaipur
+T004,C003,oops,2026-12-02 12:00:00,Mumbai
+T005,C004,900.00,not-a-date,Pune
+T002,C002,1200.00,2026-12-01 11:30:00,Delhi
